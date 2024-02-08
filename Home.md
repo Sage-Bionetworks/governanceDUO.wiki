@@ -6,3 +6,35 @@ At Sage, we extended DUO modifiers for our use cases (see figure below) and inco
 
 
 ![](https://private-user-images.githubusercontent.com/53459105/303160430-48f36673-64ed-4616-ba0c-27085cfce750.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDczNDY5OTUsIm5iZiI6MTcwNzM0NjY5NSwicGF0aCI6Ii81MzQ1OTEwNS8zMDMxNjA0MzAtNDhmMzY2NzMtNjRlZC00NjE2LWJhMGMtMjcwODVjZmNlNzUwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjA3VDIyNTgxNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZhY2NlYzk4ODllODdjZmMxMDdlYTUwZDE2NjJhMTQ0ODU4MDNmYThhODk1MGQ3ZGNhNmViYWVmMmYwZmIzN2MmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.ywPb2tp3-mOY0WSgYHn7A0nx7KACnfQNonOVZqtVSCQ)
+
+The metadata required for each dataset will vary based on the governance framework established on a project-by-project basis.
+
+| Modifier | Type | Description | Evidence |
+| --- | --- | --- | --- |
+| Clinical Care Use | Boolean | 
+| Collaboration Required | String | PI Contact information required |
+| Ethics Approval Required | Boolean |  | User prompted to provide IRB/IEC approval |
+| Genetic Studies Only | Boolean | 
+| Geographical Restriction | String | Provide country restriction [ISO3166⍺2] |
+| Institution Specific Restriction | String | Name Institution |
+| No General Methods Research | Boolean | 
+| Not-for-Profit, Non-Commercial Use Only | Boolean | 
+| Non-Commercial Use Only | Boolean |  
+| Not-for-Profit Organisation Use Only | Boolean |  
+| Population Origins or Ancestry Research Prohibited | Boolean |  
+| Project Specific Restriction | Boolean |  | User prompted to provide Intended Data Use (IDU) statement |
+| Publication Moratorium | String |  Provide date [ISO8602] |
+| Publication Required | Boolean |  
+| Research Specific Restrictions | String | Provide detail | User must agree to clickwrap and describe research use in Intended Data Use (IDU) statement |
+| Return to Database or Resource | Boolean |  
+| Time Limit on Use | String | Provide date [ISO8602] | User prompted to renew access |
+| User Specific Restriction | String | Provide detail | User may be required to join a Synapse Team
+
+# Resources
+ - [EBISPOT DUO](https://github.com/EBISPOT/DUO/blob/master/README.md)
+ - [Extension of Data Access Management](https://sagebionetworks.jira.com/wiki/spaces/PLFM/pages/2597617665/API+Changes+to+support+Extension+of+Data+Access+Management+to+Users+outside+of+Sage+ACT)
+
+
+# Publications
+ - https://doi.org/10.1016/j.xgen.2023.100381
+ - https://www.semantic-web-journal.net/system/files/swj3583.pdf
